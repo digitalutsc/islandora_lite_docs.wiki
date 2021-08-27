@@ -18,15 +18,16 @@ We are grateful for the excellent work in Islandora 2.0! But, in reviewing our f
 
 In this first phase (summer 2021) we are focused on how to bring content from an Islandora 7 repository into Drupal 9 starting with Fedora 3.x’s native atom.zip exports, processing them using Python in Jupyter Notebooks, and then importing them using the Islandora Workbench integration.
 
-## About Content
+## Useful things to know about Content
 
-* Drupal has entities and files. 
-* All entities have IDs and UUIDs.
-* Entities are grouped in "bundles" (the most common being called a "node"). These also have IDs and UUIDs.
-* Special "media" entities hold files. 
-* Nodes know about all their entities (including media entities). Media entities know about their files.
-* Entities can be interrelated and reference each other. 
-* We have fields on 
+* Drupal uses the concepts of 'entities' and 'files'. 
+* All entities have 'IDs' and 'UUIDs'.
+* Entities are grouped in 'bundles' ('nodes' and 'taxonomies' are bundles). These also have IDs and UUIDs.
+* 'media' entities hold 'files'. 
+*> Files can have fields that are indexed.
+*> Nodes know about all their entities (including media entities). Media entities know about their files.
+* Entities can reference each other. 
+
 
 
 ## Components Documentation
