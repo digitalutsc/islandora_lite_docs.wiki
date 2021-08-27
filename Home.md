@@ -18,10 +18,15 @@ We are grateful for the excellent work in Islandora 2.0! But, in reviewing our f
 
 In this first phase (summer 2021) we are focused on how to bring content from an Islandora 7 repository into Drupal 9 starting with Fedora 3.x’s native atom.zip exports, processing them using Python in Jupyter Notebooks, and then importing them using the Islandora Workbench integration.
 
+## About Content
 
-## Content Type Configuration
-
-Drupal 9 understands content as being composed of entities, including media entities, and then “bundles” of entities (the most common bundle being called a “node”). Each entity has a system-assigned ID and a UUID. Nodes are aware of all the entities in their bundle. Media entities can have multiple files and fields, and these files can also have fields. 
+* Drupal has entities and files. 
+* All entities have IDs and UUIDs.
+* Entities are grouped in "bundles" (the most common being called a "node"). These also have IDs and UUIDs.
+* Special "media" entities hold files. 
+* Nodes know about all their entities (including media entities). Media entities know about their files.
+* Entities can be interrelated and reference each other. 
+* We have fields on 
 
 
 ## Components Documentation
