@@ -17,10 +17,10 @@ We are grateful for the excellent work in Islandora 2.0! But, in reviewing our f
 
 In this first phase (summer 2021) we are focused on how to bring content from an Islandora 7 repository into Drupal 9 starting with Fedora 3.x’s native atom.zip exports, processing them using Python in Jupyter Notebooks, and then importing them using the Islandora Workbench integration.
 
-[![](https://mermaid.ink/img/eyJjb2RlIjoiZ3JhcGggVERcbiAgICBBW0ZlZG9yYSAzLnggQXRvbS56aXBdIC0tPkJbUHl0aG9uIE5vdGVib29rIFNjcmlwdHNdXG4gICAgQiAtLT4gQ1tJc2xhbmRvcmEgV29ya2JlbmNoXS0tPkRbRHJ1cGFsIDkgLSBJc2xhbmRvcmEgTGl0ZV1cbiAgICBcbiAgIiwibWVybWFpZCI6eyJ0aGVtZSI6Im5ldXRyYWwifSwidXBkYXRlRWRpdG9yIjpmYWxzZSwiYXV0b1N5bmMiOnRydWUsInVwZGF0ZURpYWdyYW0iOmZhbHNlfQ)](https://mermaid-js.github.io/mermaid-live-editor/edit##eyJjb2RlIjoiZ3JhcGggVERcbiAgICBBW0ZlZG9yYSAzLnggQXRvbS56aXBdIC0tPkJbUHl0aG9uIE5vdGVib29rIFNjcmlwdHNdXG4gICAgQiAtLT4gQ1tJc2xhbmRvcmEgV29ya2JlbmNoXS0tPkRbRHJ1cGFsIDkgLSBJc2xhbmRvcmEgTGl0ZV1cbiAgICBcbiAgIiwibWVybWFpZCI6IntcbiAgXCJ0aGVtZVwiOiBcIm5ldXRyYWxcIlxufSIsInVwZGF0ZUVkaXRvciI6ZmFsc2UsImF1dG9TeW5jIjp0cnVlLCJ1cGRhdGVEaWFncmFtIjpmYWxzZX0)
 
 ## Content Type Configuration
 
+Drupal 9 understands content as being composed of entities, including media entities, and then “bundles” of entities (the most common bundle being called a “node”). Each entity has a system-assigned ID and a UUID. Nodes are aware of all the entities in their bundle. Media entities can have multiple files and fields, and these files can also have fields. 
 
 
 ## Components Documentation
