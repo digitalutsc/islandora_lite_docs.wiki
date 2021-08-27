@@ -24,8 +24,9 @@ In this first phase (summer 2021) we are focused on how to bring content from an
 * All entities have 'IDs' and 'UUIDs'.
 * Entities are grouped in 'bundles' ('nodes' and 'taxonomies' are bundles). These also have IDs and UUIDs.
 * 'media' entities hold 'files'. 
-*> Files can have fields that are indexed.
-*> Nodes know about all their entities (including media entities). Media entities know about their files.
+> * Files can have fields that are indexed.
+> * Nodes know about all their entities (including media entities). 
+> * Media entities know about their files.
 * Entities can reference each other. 
 
 
