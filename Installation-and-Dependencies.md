@@ -138,6 +138,12 @@ https://github.com/Natkeeran/islandora_workbench/tree/islandora_lite
 * In each separate site?
 * Single site ? https://www.drupal.org/project/entity_share 
 
+## Generating Derivitives
+
+Islandora Lite makes available a configurable option to allow for alternative derivative creation and data extraction in Islandora core. 
+
+Islandora Lite uses Drupal's Advanced Queue (third party module) and Advanced Queue Runner  to manage the creation of derivatives and general data extraction. In this, it provides an alternative to Apache Camel, Alpaca, and Karaf in the larger stack.
+A Drupal action is triggered, which is queued in Advanced Queue, and processed using the Advanced Queue runner. This empowers Islandora users to take advantage of the scalability of running a queue system (including making microservices and job scheduling available to the system), while also getting status/error reporting in the Drupal UI and keeping the system in PhP. 
 
 ## Dependencies
 
