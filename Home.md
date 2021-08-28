@@ -1,11 +1,15 @@
 # The following documentation is a work in progress.  
 
-## Islandora Lite Wiki
+## Introduction
 
 * [Old Documentation Notes](https://docs.google.com/document/d/1ySjZnlgS10byo_3IR429Vg3CKRboeLpjJ0NQqh7VVv0/edit?usp=sharing)
 * Development tasks are being migrated to [a Github Project](https://github.com/digitalutsc/islandora_lite_docs/projects/1)
 
 This documentation pertains to the UTSC-specific implementation of Islandora 2.0. The full documentation for that project available [on the Islandora Foundation github pages site](https://islandora.github.io/documentation/). We are prioritizing migration of content from existing Islandora 7 sites in early 2022 into this system. 
+
+## High level systems diagram
+
+![High level systems diagram](https://github.com/digitalutsc/islandora_lite_docs/blob/main/Islandora%20Lite%20System.svg)
 
 ## Values/Goals/Strategies
 
