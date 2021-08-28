@@ -1,0 +1,1 @@
+Although Drupal’s Search API permits multiple back-ends, we use Solr and Drupal’s Apache Solr project, as well as the Advanced Search module, to offer a default, configurable, simple search as well as an advanced Boolean search. 
