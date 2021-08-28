@@ -21,9 +21,4 @@ We are grateful for the excellent work in Islandora 2.0! But, in reviewing our f
 In this first phase (2021) we are focused on how to bring content from an Islandora 7 repository into Drupal 9 starting with Fedora 3.x’s native atom.zip exports, processing them using Python in Jupyter Notebooks, and then importing them using the Islandora Workbench integration.
 
 
-## Dependencies
 
-* Drupal 9 installation
-* [View Mode Switch](https://www.drupal.org/project/view_mode_switch)
-* [Ark Minting and Binding Service](https://github.com/digitalutsc/arks-service/blob/master/README.md)
-* [Triple-store Indexer](https://github.com/digitalutsc/triplestore_indexer/blob/main/README.md)
