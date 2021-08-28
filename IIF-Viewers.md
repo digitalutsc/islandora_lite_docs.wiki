@@ -1,0 +1,1 @@
+Islandora uses Cantaloupe to provide IIIF images, and we are using Islandora’s Open SeaDragon integration for our IIIF viewer for both books and large images. The viewer offers drag and drop manifest capabilities.  IIIF2 support. Only used for images. 
