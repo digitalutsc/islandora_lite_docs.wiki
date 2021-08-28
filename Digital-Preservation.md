@@ -37,3 +37,7 @@ AddFileJsonLD_IslandoraLite - gets the jsonld representation of each file associ
 Bags are named using a combination of a user-defined namespace (usually corresponding to the site from which the bag was derived) the UUID for the node, and the Node ID. This pattern of readable_systemID_UUID is used as the convention for naming throughout the directories of the bag. 
 
 OCFL objects are validated using the python validator https://github.com/zimeon/ocfl-py and then stored in a user-defined location that includes a copy of the OCFL specification. Thus, exported bags contain all the data and metadata from Islandora_Lite and supports the rebuilding of the repository from the data represented in the directory. 
+
+## Restoring/Roundtripping OCFL objects in Drupal
+
+Currently: Break apart and reingest using Islandora workbench
