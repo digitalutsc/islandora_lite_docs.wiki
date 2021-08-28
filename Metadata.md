@@ -6,5 +6,5 @@ The Islandora Workbench module provides a method for batch ingesting, and batch 
 
 https://github.com/Natkeeran/islandora_workbench/tree/islandora_lite
 
- Batch Ingest and Update - Drupal Views Bulk Operations
+Batch Ingest and Update - Drupal Views Bulk Operations
 Assess what Views Bulk Operations will do
