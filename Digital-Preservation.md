@@ -13,3 +13,7 @@ On each file entity there is one JSON field, and default text fields extracted f
 We currently assume that users have JSON content, created using the built-in PHP function for XML to JSON, and that JSON will be imported using Workbench. The migration case is our priority.
 
 Still to determine: We need to make sure we are generating checksums before ingest, and then check checksums after they are ingested (checksum checker or ingest workflow).
+
+## Checksum Checking
+
+RipRap using Drupal fields, generating exportable report for items that pass and fail and comparing against the imported checksum (in FITS)
