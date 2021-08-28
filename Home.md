@@ -2,7 +2,7 @@
 
 ## Islandora Lite Wiki
 
-* [Documentation Notes](https://docs.google.com/document/d/1ySjZnlgS10byo_3IR429Vg3CKRboeLpjJ0NQqh7VVv0/edit?usp=sharing)
+* [Old Documentation Notes](https://docs.google.com/document/d/1ySjZnlgS10byo_3IR429Vg3CKRboeLpjJ0NQqh7VVv0/edit?usp=sharing)
 
 This documentation pertains to the UTSC-specific implementation of Islandora 2.0. The full documentation for that project available [on the Islandora Foundation github pages site](https://islandora.github.io/documentation/). We are prioritizing migration of content from existing Islandora 7 sites in early 2022 into this system. 
 
