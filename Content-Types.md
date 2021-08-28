@@ -26,3 +26,6 @@ Every node in Drupal containing Media (so all the ones in Islandora Lite) has a 
 Conforming to [Web Annotation Model](https://www.w3.org/TR/annotation-model/)
 
 ### Manuscript/Comparison Viewer
+
+## File Storage
+
