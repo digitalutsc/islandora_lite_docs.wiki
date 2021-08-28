@@ -1,4 +1,4 @@
-# The following documentation is a work in progress.  
+# The following documentation is incomplete! 
 
 ## Introduction
 
