@@ -24,7 +24,7 @@ Drupal's versioning system in views
 
 ## OCFL Export
 
-[OCF specification](OCFL specification)
+[OCF specification](https://ocfl.io/0.9/spec/)
 
 ### Plugins for Baggit
 
