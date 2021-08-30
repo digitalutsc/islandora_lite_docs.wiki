@@ -7,7 +7,7 @@
 
 This documentation pertains to the UTSC-specific implementation of Islandora 2.0. The full documentation for that project available [on the Islandora Foundation github pages site](https://islandora.github.io/documentation/). We are prioritizing migration of content from existing Islandora 7 sites in early 2022 into this system. 
 
-## High level systems diagram phase 1
+## Target Systems Diagram
 
 ![High level systems diagram](https://github.com/digitalutsc/islandora_lite_docs/blob/main/Islandora%20Lite%20System.svg)
 
