@@ -1,5 +1,7 @@
 # Configure solr core to index fields as case insensitive fields
-* Define the following field type in `schema_extra_types.xml`.  In ISLE-DC, you can find that in `/opt/solr/server/solr/ISLANDORA/conf`
+* Define the following field type in `schema_extra_types.xml`.  
+   * In ISLE-DC, it's located at `/opt/solr/server/solr/ISLANDORA/conf`
+   * In Islandora Playbook, it's located at `/var/solr/data/ISLANDORA/conf`
 
 ```
 <fieldType name="string_case_insensitive" class="solr.TextField" positionIncrementGap="100">
