@@ -1,5 +1,5 @@
 # Configure solr core to index fields as case insensitive fields
-* Define the following field type in schema_extra_types.xml
+* Define the following field type in `schema_extra_types.xml`.  In ISLE-DC, you can find that in `/opt/solr/server/solr/ISLANDORA/conf`
 
 ```
 <fieldType name="string_case_insensitive" class="solr.TextField" positionIncrementGap="100">
@@ -15,9 +15,11 @@
 
 ```
 
-* Add the following copy fields
+* Add the following copy fields `schema_extra_fields.xml`
 ```
 <dynamicField name="tm_lowercase_*" type="string_case_insensitive" indexed="true" stored="true" multiValued="true"/>                                           
 <copyField source="ss_*" dest="tm_lowercase_*" maxChars="30000" />                                                                                             
 <copyField source="sm_*" dest="tm_lowercase_*" maxChars="30000" />     
 ```
+
+* Restart the Solr server
