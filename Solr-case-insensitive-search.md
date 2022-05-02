@@ -1,0 +1,23 @@
+# Configure solr core to index fields as case insensitive fields
+* Define the following field type in schema_extra_types.xml
+
+```
+<fieldType name="string_case_insensitive" class="solr.TextField" positionIncrementGap="100">
+  <analyzer type="index">
+    <tokenizer class="solr.StandardTokenizerFactory"/>
+    <filter class="solr.LowerCaseFilterFactory"/>
+  </analyzer>
+  <analyzer type="query">
+    <tokenizer class="solr.StandardTokenizerFactory"/>
+    <filter class="solr.LowerCaseFilterFactory"/>
+  </analyzer>
+</fieldType>
+
+```
+
+* Add the following copy fields
+```
+<dynamicField name="tm_lowercase_*" type="string_case_insensitive" indexed="true" stored="true" multiValued="true"/>                                           
+<copyField source="ss_*" dest="tm_lowercase_*" maxChars="30000" />                                                                                             
+<copyField source="sm_*" dest="tm_lowercase_*" maxChars="30000" />     
+```
