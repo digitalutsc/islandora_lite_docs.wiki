@@ -1,6 +1,9 @@
-Note: For this be effective on search, field need to be set to `String` instead of `Fulltext`
+
 
 # Configure solr core to index fields as case insensitive fields
+
+**Note: For this be effective on search, field need to be set to `String` instead of `Fulltext`**
+
 * Define the following field type in `schema_extra_types.xml`.  
    * In ISLE-DC, it's located at `/opt/solr/server/solr/ISLANDORA/conf`
    * In Islandora Playbook, it's located at `/var/solr/data/ISLANDORA/conf`
