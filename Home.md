@@ -6,7 +6,7 @@
 * [Small videos of different features from August 2021](https://www.youtube.com/channel/UCCcG29LsfnAum2_A6ucEQWA/videos)
 * [Islandora Online presentation from August 2021](https://docs.google.com/presentation/d/1Z3QLMzcm9494G-veF8Z9bTYMqwrv5n_u5p7vZkEnQNY/edit#slide=id.gec7cb1f519_5_31)
 
-This documentation pertains to the UTSC-specific implementation of Islandora 2.0. The full documentation for that project available [on the Islandora Foundation github pages site](https://islandora.github.io/documentation/). We are prioritizing migration of content from existing Islandora 7 sites in early 2022 into this system. 
+This documentation pertains to the UTSC-specific implementation of Islandora 2.0. The full documentation for that project available [on the Islandora Foundation github pages site](https://islandora.github.io/documentation/). 
 
 ## Target Systems Diagram
 
