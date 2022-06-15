@@ -2,7 +2,7 @@
 
 ## Introduction
 
-* View development in[this Github Project](https://github.com/orgs/digitalutsc/projects/1)
+* View development and Roadmap in[this Github Project](https://github.com/orgs/digitalutsc/projects/1)
 * [Small videos of different features from August 2021](https://www.youtube.com/channel/UCCcG29LsfnAum2_A6ucEQWA/videos)
 * [Islandora Online presentation from August 2021](https://docs.google.com/presentation/d/1Z3QLMzcm9494G-veF8Z9bTYMqwrv5n_u5p7vZkEnQNY/edit#slide=id.gec7cb1f519_5_31)
 
@@ -23,7 +23,7 @@ This documentation pertains to the UTSC-specific implementation of Islandora 2.0
 
 ## Proposed Migration path
 
-In this first phase (2021) we are focused on how to bring content from an Islandora 7 repository into Drupal 9 starting with Fedora 3.x’s native atom.zip exports, processing them using Python in Jupyter Notebooks, and then importing them using the Islandora Workbench integration into our implementation of Islandora. 
+In this phase (2022) we are focused on how to bring content from an Islandora 7 repository into Drupal 9. We use Fedora 3.x’s native atom.zip exports, processing them using Python in Jupyter Notebooks, and then importing them using the Islandora Workbench integration into our implementation of Islandora. We are not currently focused on extending derivative creation or Fedora storage, though we have plans to review both. 
 
 
 
