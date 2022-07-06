@@ -1,4 +1,6 @@
 # Mirador Search and Annotations
+Please note, the following instructions are to setup a prototype.  Not intended for production setup.
+
 ## Setup
 1. Install and run [Simple Annotation Server](https://github.com/glenrobson/SimpleAnnotationServer).
 2. Change the Islandora IIIF (`iiif_vew_manifest`) branch to `search`.
