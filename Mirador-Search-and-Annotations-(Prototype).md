@@ -3,7 +3,7 @@ Please note, the following instructions are to setup a prototype.  Not intended 
 
 ## Setup
 1. Install and run [Simple Annotation Server](https://github.com/glenrobson/SimpleAnnotationServer).
-2. Change the Islandora IIIF (`iiif_vew_manifest`) branch to `search`.
+2. Change the Islandora IIIF (`iiif_vew_manifest`) branch to `[search](https://github.com/digitalutsc/iiif_view_manifest/tree/search)`.
 3. Change the Islandora Mirador (`islandora_mirador`) branch to `annotations`.
     1. This branch includes a built version of Mirador Viewer in `js/dist`. If you want to make changes to Mirador such as changing the plugins, you will have to rebuild using [Mirador integration for Omeka](https://github.com/digitalutsc/Mirador-integration-Omeka) (`sas` branch), then replace the files.
 
