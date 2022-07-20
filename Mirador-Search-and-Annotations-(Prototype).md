@@ -15,7 +15,7 @@ Please note, the following instructions are to setup a prototype.  Not intended 
 ## Indexing With SAS
 1. Navigate to `node/[nid]/book-manifest`, where nid is the node id of the node you wish to annotate.
 2. Find the canvas URL(s). They should look something like `https:\/\/islandora.traefik.me\/node\/[nid]\/canvas\/[mid]`.
-3. Navigate to Index Manifest in Simple Annotation Server and enter the canvas URL(s). You will have to remove the backslashes used to escape the slash characters.
+3. Navigate to [http://localhost:8888/uploadManifest.xhtml](Index Manifest URL) in Simple Annotation Server and enter the canvas URL(s). You will have to remove the backslashes used to escape the slash characters.
 4. Copy the manifest ID (found in the URL of the page after `manifest=`) and enter it in the `field_manifest_id` of the corresponding node. Previously indexed manifests can be viewed under View Annotations in the Simple Annotation Server.
 5. Get annotation list of Google Cloud Vision OCR using [gcv2annotationList](https://github.com/AndrewEffendi/gcv2annotationList). Make sure that the canvas URL is correct because this is what Simple Annotation Server uses to associate the annotations with the canvas.
 6. Navigate to Load Annotation List in Simple Annotation Server and enter the URL of the annotation list. You can use a file URI (e.g. `file:///path/to/file`).
