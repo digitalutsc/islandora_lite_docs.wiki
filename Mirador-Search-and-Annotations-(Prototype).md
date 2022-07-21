@@ -13,8 +13,8 @@ Please note, the following instructions are to setup a prototype.  Not intended 
 3. Create and/or add `field_manifest_id` field to repository objects.
 
 ## Indexing With SAS
-1. Navigate to `node/[nid]/book-manifest`, where nid is the node id of the node you wish to annotate.
-2. Navigate to http://localhost:8888/uploadManifest.xhtml (Index Manifest URL) in Simple Annotation Server and enter the book manifest URL(s) (eg. http://localhost:8000/node/12/book-manifest). 
+1. Navigate to `node/[nid]/book-manifest`, where nid is the node id of the node you wish to annotate. (ie. http://localhost:8000/node/12/book-manifest). 
+2. Navigate to http://localhost:8888/uploadManifest.xhtml (Index Manifest URL) in Simple Annotation Server and enter the book manifest URL(s) 
 3. Copy the manifest ID (found in the URL of the page after `manifest=`) and enter it in the `field_manifest_id` of the corresponding node. Previously indexed manifests can be viewed under View Annotations in the Simple Annotation Server.
 4. In a book manifest (ie. http://localhost:8000/node/12/book-manifest), find the canvas URL(s). They should look something like `https:\/\/islandora.traefik.me\/node\/[nid]\/canvas\/[mid]`.
 5. Get input.json for step 6 below at https://cloud.google.com/vision/docs/drag-and-drop, by downloading an page image, and drop it in the UI, copy the response json as input.json, proceed to step 6 
