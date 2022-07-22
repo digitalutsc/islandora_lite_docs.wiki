@@ -38,7 +38,7 @@ cd islandora-playbook
 vagrant up
 ````
 
-2. After the playbook installation is completed. Run the ingest content by following exact steps with https://github.com/digitalutsc/islandora_lite_docs/wiki/8.-Ingesting-Content
+2. After the playbook installation is completed. Run the ingest sample objects by following exact steps with https://github.com/digitalutsc/islandora_lite_docs/wiki/8.-Ingesting-Content
 
 3. Access to the playbook with ssh by: 
 ````
