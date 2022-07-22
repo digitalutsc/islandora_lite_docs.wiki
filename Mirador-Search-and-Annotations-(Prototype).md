@@ -48,7 +48,7 @@ vagrant ssh
 - Download Mirador sample configs
 ````
 cd /opt 
-git clone https://github.com/digitalutsc/mirador_annotation_configs.git 
+sudo git clone https://github.com/digitalutsc/mirador_annotation_configs.git 
 cd /opt/mirador_annotation_configs/scripts && sudo chmod +x *.sh && sudo ./deploy_annotation.sh
 ````
 
