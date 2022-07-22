@@ -31,7 +31,7 @@ Please note, the following instructions are to setup a prototype.  Not intended 
 
 ## Deploy the demo
 
-- Clone and run islandora playbook, branch `mirador_annotation`
+- Clone and run islandora playbook (https://github.com/digitalutsc/islandora-playbook/tree/mirador_annotation), branch `mirador_annotation`
 ````
 git clone -b mirador_annotation https://github.com/digitalutsc/islandora-playbook.git
 cd islandora-playbook
@@ -57,7 +57,7 @@ cd /opt/mirador_annotation_configs/scripts && sudo chmod +x *.sh && sudo ./deplo
 sudo java -jar /opt/sas/dependency/jetty-runner.jar --port 8888 /opt/sas/simpleAnnotationStore.war &
 ````
 
-- Index outcome of Google Vision API to Simple annotation Server
+- Index outcome from Google Vision API for the sample book to Simple annotation Server
 ````
 cd /opt/mirador_annotation_configs/scripts && sudo chmod +x *.sh && sudo ./gen_annotation_list.sh
 ````
