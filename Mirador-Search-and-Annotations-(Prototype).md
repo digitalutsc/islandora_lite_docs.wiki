@@ -31,7 +31,7 @@ Please note, the following instructions are to setup a prototype.  Not intended 
 
 ## Demo
 
-- Clone and run islandora playbook, branch `islandora_lite`
+- Clone and run islandora playbook, branch `mirador_annotation`
 ````
 git clone -b mirador_annotation https://github.com/digitalutsc/islandora-playbook.git
 cd islandora-playbook
