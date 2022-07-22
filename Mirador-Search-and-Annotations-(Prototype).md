@@ -31,38 +31,40 @@ Please note, the following instructions are to setup a prototype.  Not intended 
 
 ## Deploy the demo
 
-- Clone and run islandora playbook (https://github.com/digitalutsc/islandora-playbook/tree/mirador_annotation), branch `mirador_annotation`
+1. Clone and run islandora playbook (https://github.com/digitalutsc/islandora-playbook/tree/mirador_annotation), branch `mirador_annotation`
 ````
 git clone -b mirador_annotation https://github.com/digitalutsc/islandora-playbook.git
 cd islandora-playbook
 vagrant up
 ````
 
-- After the playbook installation is completed. Run the ingest content by following exact steps with https://github.com/digitalutsc/islandora_lite_docs/wiki/8.-Ingesting-Content
+2. After the playbook installation is completed. Run the ingest content by following exact steps with https://github.com/digitalutsc/islandora_lite_docs/wiki/8.-Ingesting-Content
 
-- Access to the playbook with ssh by: 
+3. Access to the playbook with ssh by: 
 ````
 vagrant ssh
 ```` 
 
-- Download Mirador sample configs
+4. Apply the reversed proxy by following these steps at https://github.com/digitalutsc/islandora-playbook/blob/mirador_annotation/reverse_proxy.md
+
+5. Download Mirador sample configs
 ````
 cd /opt 
 sudo git clone https://github.com/digitalutsc/mirador_annotation_configs.git 
 cd /opt/mirador_annotation_configs/scripts && sudo chmod +x *.sh && sudo ./deploy_annotation.sh
 ````
 
-- Start Simple Annotation Server 
+6. Start Simple Annotation Server 
 ````
 sudo java -jar /opt/sas/dependency/jetty-runner.jar --port 8888 /opt/sas/simpleAnnotationStore.war &
 ````
 
-- Index outcome from Google Vision API for the sample book to Simple annotation Server
+7. Index outcome from Google Vision API for the sample book to Simple annotation Server
 ````
 cd /opt/mirador_annotation_configs/scripts && sudo chmod +x *.sh && sudo ./gen_annotation_list.sh
 ````
 
-- Visit the book http://localhost:8000/node/15, Full screen the mirador viewer and switch to annotation tab one the left side to see the annotation. 
+8. Visit the book http://localhost:8000/node/15, Full screen the mirador viewer and switch to annotation tab one the left side to see the annotation. 
 
 
 
