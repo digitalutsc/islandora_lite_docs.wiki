@@ -28,3 +28,40 @@ Please note, the following instructions are to setup a prototype.  Not intended 
 - Check for CORS blocking requests. See above.
 - Check that you have the correct branch of Islandora Mirador checked out.
 - Annotation and Search tabs will not show up in the Mirador Viewer if the URLs are not configured in the module or block settings.
+
+## Demo
+
+- Clone and run islandora playbook, branch `islandora_lite`
+````
+git clone -b mirador_annotation https://github.com/digitalutsc/islandora-playbook.git
+cd islandora-playbook
+vagrant up
+````
+
+- After the playbook installation is completed. Run the ingest content by following exact steps with https://github.com/digitalutsc/islandora_lite_docs/wiki/8.-Ingesting-Content
+
+- Access to the playbook with ssh by: 
+````
+vagrant ssh
+```` 
+
+- Download Mirador sample configs
+````
+cd /opt 
+git clone https://github.com/digitalutsc/mirador_annotation_configs.git 
+cd /opt/mirador_annotation_configs/scripts && sudo chmod +x *.sh && sudo ./deploy_annotation.sh
+````
+
+- Start Simple Annotation Server 
+````
+sudo java -jar /opt/sas/dependency/jetty-runner.jar --port 8888 /opt/sas/simpleAnnotationStore.war &
+````
+
+- Index outcome of Google Vision API to Simple annotation Server
+````
+cd /opt/mirador_annotation_configs/scripts && sudo chmod +x *.sh && sudo ./gen_annotation_list.sh
+````
+
+
+
+
