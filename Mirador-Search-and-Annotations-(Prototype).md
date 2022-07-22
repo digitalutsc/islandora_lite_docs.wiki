@@ -29,7 +29,7 @@ Please note, the following instructions are to setup a prototype.  Not intended 
 - Check that you have the correct branch of Islandora Mirador checked out.
 - Annotation and Search tabs will not show up in the Mirador Viewer if the URLs are not configured in the module or block settings.
 
-## Demo
+## Deploy the demo
 
 - Clone and run islandora playbook, branch `mirador_annotation`
 ````
