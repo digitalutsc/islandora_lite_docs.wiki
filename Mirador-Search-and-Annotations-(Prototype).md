@@ -40,9 +40,7 @@ vagrant up
 
 2. After the playbook installation is completed. Run the ingest sample objects by following the steps with https://github.com/digitalutsc/islandora_lite_docs/wiki/8.-Ingesting-Content
 
-  * **Note:** 
-
-      In the section ["Execute task"](https://github.com/digitalutsc/islandora_lite_docs/wiki/8.-Ingesting-Content#execute-tasks), run these two commands below instead: 
+  * **Note:**: In the section ["Execute task"](https://github.com/digitalutsc/islandora_lite_docs/wiki/8.-Ingesting-Content#execute-tasks), run these two commands below instead: 
 
 ````
 islandora_workbench$ ./workbench --config islandora_workbench_lite/create_islandora_object-for-playbook.yml
