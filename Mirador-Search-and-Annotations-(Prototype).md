@@ -54,6 +54,8 @@ vagrant ssh
 
 4. Apply the reversed proxy by following these steps at https://github.com/digitalutsc/islandora-playbook/blob/mirador_annotation/reverse_proxy.md
 
+    **Important Note:** If images are not loading in Mirador viewer or Openseadragon viewer, reboot the playbook by `vagrant halt` or `sudo reboot` (inside the playbook)
+
 5. Download Mirador sample configs
 ````
 cd /opt 
