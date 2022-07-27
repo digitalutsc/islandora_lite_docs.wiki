@@ -71,7 +71,7 @@ sudo java -jar /opt/sas/dependency/jetty-runner.jar --port 8888 /opt/sas/simpleA
 cd /opt/mirador_annotation_configs/scripts && sudo chmod +x *.sh && sudo ./gen_annotation_list.sh
 ````
 
-8. Visit the book http://localhost:8000/node/12, Full screen the mirador viewer and switch to annotation tab one the left side to see the annotation. 
+8. Visit the book http://localhost:8000/node/12 OR http://localhost:8000/node/38, Full screen the mirador viewer and switch to annotation tab one the left side to see the annotation. 
 ![Screen Shot 2022-07-22 at 7 25 47 AM](https://user-images.githubusercontent.com/7862086/180430164-a58e7e5b-1deb-49a0-b697-a91b17295202.png)
 
 
