@@ -75,6 +75,7 @@ cd /opt/mirador_annotation_configs/scripts && sudo chmod +x *.sh && sudo ./gen_a
 
 8. Visit the book http://localhost:8000/node/12 OR http://localhost:8000/node/38, Full screen the mirador viewer and switch to annotation tab one the left side to see the annotation. 
 
+   **Important note:** Currently, there are some issues which prevent tile images loaded in Mirador viewer, while logging in. If so, please logout and then revisit the two books http://localhost:8000/node/12 OR http://localhost:8000/node/38
 
 ![Screen Shot 2022-07-22 at 7 25 47 AM](https://user-images.githubusercontent.com/7862086/180430164-a58e7e5b-1deb-49a0-b697-a91b17295202.png)
 
