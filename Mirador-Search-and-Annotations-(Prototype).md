@@ -62,6 +62,7 @@ cd /opt
 sudo git clone https://github.com/digitalutsc/mirador_annotation_configs.git 
 cd /opt/mirador_annotation_configs/scripts && sudo chmod +x *.sh && sudo ./deploy_annotation.sh
 ````
+Code: https://github.com/digitalutsc/mirador_annotation_configs/blob/main/scripts/deploy_annotation.sh
 
 6. Start Simple Annotation Server 
 ````
@@ -72,6 +73,7 @@ sudo java -jar /opt/sas/dependency/jetty-runner.jar --port 8888 /opt/sas/simpleA
 ````
 cd /opt/mirador_annotation_configs/scripts && sudo chmod +x *.sh && sudo ./gen_annotation_list.sh
 ````
+Code: https://github.com/digitalutsc/mirador_annotation_configs/blob/main/scripts/gen_annotation_list.sh
 
 8. Visit the book http://localhost:8000/node/12 OR http://localhost:8000/node/38, Full screen the mirador viewer and switch to annotation tab one the left side to see the annotation. 
 
