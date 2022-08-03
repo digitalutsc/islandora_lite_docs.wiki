@@ -1,5 +1,3 @@
-# The following documentation is incomplete! 
-
 ## Introduction
 
 * View development and Roadmap in[this Github Project](https://github.com/orgs/digitalutsc/projects/1)
