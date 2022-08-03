@@ -21,9 +21,6 @@ This documentation pertains to the UTSC-specific implementation of Islandora 2.0
 * Preservation is practice: We will monitor the health of content in the system using checksum checking and will serialize to bags. These will be stored and monitored in a separate system. Maybe Fedora.
 * We will maintain a playbook to simplify deployment and testing for us and others.
 
-## Proposed Migration path
-
-In this phase (2022) we are focused on how to bring content from an Islandora 7 repository into Drupal 9. We use Fedora 3.x’s native atom.zip exports, processing them using Python in Jupyter Notebooks, and then importing them using the Islandora Workbench integration into our implementation of Islandora. We are not currently focused on extending derivative creation or Fedora storage, though we have plans to review both. 
 
 
 
