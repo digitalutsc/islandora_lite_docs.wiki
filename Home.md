@@ -3,8 +3,8 @@
 ## Introduction
 
 * View development and Roadmap in[this Github Project](https://github.com/orgs/digitalutsc/projects/1)
-* [Small videos of different features from August 2021](https://www.youtube.com/channel/UCCcG29LsfnAum2_A6ucEQWA/videos)
 * [Islandora Online presentation from August 2021](https://docs.google.com/presentation/d/1Z3QLMzcm9494G-veF8Z9bTYMqwrv5n_u5p7vZkEnQNY/edit#slide=id.gec7cb1f519_5_31)
+* [IslandoraCon Presentation August 2022](https://docs.google.com/presentation/d/1sCKO5wq-8-5o1-teKdnO_fxVfgXCBQzWCZlZn6pX8cA/edit?usp=sharing)
 
 This documentation pertains to the UTSC-specific implementation of Islandora 2.0. The full documentation for that project available [on the Islandora Foundation github pages site](https://islandora.github.io/documentation/). 
 
@@ -19,7 +19,7 @@ This documentation pertains to the UTSC-specific implementation of Islandora 2.0
 * Prefer modular to monolithic.
 * Consider accessibility first.
 * Prioritize and test for multilingual support.
-* Preservation is practice: We will monitor the health of content in the system using checksum checking and will serialize to a OCFL object that complies with the bagit specification. These will be stored and monitored in a separate system. Maybe Fedora.
+* Preservation is practice: We will monitor the health of content in the system using checksum checking and will serialize to bags. These will be stored and monitored in a separate system. Maybe Fedora.
 * We will maintain a playbook to simplify deployment and testing for us and others.
 
 ## Proposed Migration path
