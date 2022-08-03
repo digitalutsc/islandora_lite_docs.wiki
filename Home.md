@@ -1,6 +1,6 @@
 ## Introduction
 
-* View development and Roadmap in[this Github Project](https://github.com/orgs/digitalutsc/projects/1)
+* View development and Roadmap in [this Github Project](https://github.com/orgs/digitalutsc/projects/1)
 * [Islandora Online presentation from August 2021](https://docs.google.com/presentation/d/1Z3QLMzcm9494G-veF8Z9bTYMqwrv5n_u5p7vZkEnQNY/edit#slide=id.gec7cb1f519_5_31)
 * [IslandoraCon Presentation August 2022](https://docs.google.com/presentation/d/1sCKO5wq-8-5o1-teKdnO_fxVfgXCBQzWCZlZn6pX8cA/edit?usp=sharing)
 
