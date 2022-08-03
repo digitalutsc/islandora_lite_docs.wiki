@@ -10,7 +10,8 @@ This documentation pertains to the UTSC-specific implementation of Islandora 2.0
 
 ## Target Systems Diagram
 
-![Islandora Lite System (2)](https://user-images.githubusercontent.com/467898/173884185-de53897e-6b73-45f4-8f23-31c13ccfcd05.svg)
+![Islandora Lite System (2)](https://user-images.githubusercontent.com/467898/182697992-4d7da8ee-fa6e-47f0-a9f6-bd44084e5ca9.png)
+
 
 
 ## Values/Goals/Strategies
