@@ -29,6 +29,55 @@ Please note, the following instructions are to setup a prototype.  Not intended 
 - Check that you have the correct branch of Islandora Mirador checked out.
 - Annotation and Search tabs will not show up in the Mirador Viewer if the URLs are not configured in the module or block settings.
 
+## Setup Simple Annotation Server with Solr
+
+1. Download Simple Annotation Server repository: `git clone https://github.com/digitalutsc/SimpleAnnotationServer.git /opt`
+
+### Create a new Solr core for annotations
+
+1. Tried the following commands on the playbook: 
+````
+cd /opt/solr
+mkdir -p server/solr/annotations/data
+cp -r ../SimpleAnnotationServer/src/main/resources/solr/* server/solr/annotations/
+````
+
+2. Change the domain name in the [sas.properties](https://github.com/digitalutsc/SimpleAnnotationServer/blob/dsu_utsc/src/main/webapp/WEB-INF/sas.properties#L28) from `localhost` to DNS of Solr
+````
+sudo nano /opt/SimpleAnnotationServer/src/main/webapp/WEB-INF/sas.properties
+````
+
+3. Copy the configs which provided by SimpleAnnotationServer for annotation core:
+
+````
+sudo mkdir -p /var/solr/data/annotations/conf
+sudo cp -r /opt/solr/server/solr/annotations /var/solr/data/annotations
+````
+
+4. Create an annotations core
+
+````
+cd /opt/solr
+sudo chown -R solr:solr /var/solr
+sudo -u solr bin/solr create -c annotations -p 8983
+````
+
+5a. For development, run the build of SimpleAnnotationServer, the server should be up running. 
+
+````
+cd /opt/SimpleAnnotationServer
+sudo mvn jetty:run
+````
+
+5b. For deployment (for UTSC-DSU only), download the following war file (TBD) then run: 
+
+````
+sudo java -jar /opt/sas/dependency/jetty-runner.jar --port 8888 /opt/sas/simpleAnnotationStore_dsu_utsc.war &
+````
+
+
+### Build 
+
 ## Tryout the demo
 
 1. Clone and run islandora playbook (https://github.com/digitalutsc/islandora-playbook/tree/mirador_annotation), branch `mirador_annotation`
