@@ -120,7 +120,7 @@ sudo java -jar /opt/sas/dependency/jetty-runner.jar --port 8888 /opt/sas/simpleA
 
 7. Index outcome from Google Vision API for the sample book to Simple annotation Server
 ````
-cd /opt/mirador_annotation_configs/scripts && sudo chmod +x *.sh && sudo ./gen_annotation_list.sh
+sudo ./gen_annotation_list.sh {{ path }}/gcv2annotationList {{ path }}/{{ Spreadsheet has OCR json }}.csv {{ path of output json files }} {{ Drupal account's username }} {{ Drupal account's password }}
 ````
 Code: https://github.com/digitalutsc/mirador_annotation_configs/blob/main/scripts/gen_annotation_list.sh
 
