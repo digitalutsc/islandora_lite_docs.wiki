@@ -8,7 +8,7 @@ isle-dc/codebase$ composer require phan/phan
 
 2. Install Phan dependency: [php-ast](https://github.com/nikic/php-ast). Installation instructions can be found [here](https://github.com/nikic/php-ast#installation).
 
-2. Create `isle-dc/codebase/.phan/config.php`
+3. Create `isle-dc/codebase/.phan/config.php`
 
 #### Sample Configuration File
 ```php
@@ -43,10 +43,42 @@ For more configuration options, please see:
 * [Phan Config Settings](https://github.com/phan/phan/wiki/Phan-Config-Settings)
 * [/Phan/config](https://github.com/phan/phan/blob/v5/src/Phan/Config.php)
 
-3. Run Phan.
+4. Run Phan.
 ```bash
 isle-dc/codebase$ ./vendor/bin/phan
 ```
+
+## Generating separate output files for different modules
+
+```bash
+#!/bin/bash
+
+src=web/modules/contrib # directory containing modules
+dest=phan_logs # output directory
+
+mkdir -p $dest
+
+# get phan output
+output=$dest/phan_output.txt
+./vendor/bin/phan -o $output
+
+# generate separate files for each module
+for module in $src/*; do
+
+    msgs=$dest/$(basename "$module").txt
+    grep "$module" $output > $msgs
+
+    # remove file if empty (no logs)
+    if [[ -z $(grep '[^[:space:]]' $msgs) ]]; then
+        rm $msgs
+    fi
+
+done
+```
+
+To run: `isle-dc/codebase$ ./generate_phan.sh`
+
+If permission denied, check if you have execute permissions by running `ls -l generate_phan.sh`. If not, run `chmod +x generate_phan.sh`.
 
 # PHPStan
 
@@ -86,9 +118,9 @@ for module in $dir/*; do
 done
 ```
 
-Run using the command: `./phps.sh`
+Run using the command: `./generate_phpstan.sh`
 
-If permission denied, check if you have execute permissions by running `ls -l phps.sh`. If not, run `chmod +x phps.sh`.
+If permission denied, check if you have execute permissions by running `ls -l generate_phpstan.sh`. If not, run `chmod +x generate_phpstan.sh`.
 
 # Drupal-Check
 
@@ -96,6 +128,8 @@ If permission denied, check if you have execute permissions by running `ls -l ph
 ```bash
 composer require mglaman/drupal-check --dev
 ```
+
+See [drupal-check](https://github.com/mglaman/drupal-check) for more info.
 
 ## Running drupal-check against multiple directories
 
