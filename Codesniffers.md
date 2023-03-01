@@ -10,7 +10,7 @@ isle-dc/codebase$ composer require phan/phan
 
 3. Create `isle-dc/codebase/.phan/config.php`
 
-#### Sample Configuration File
+**Sample Configuration File**
 ```php
 <?php
 
