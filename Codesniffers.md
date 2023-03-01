@@ -87,6 +87,13 @@ If permission denied, check if you have execute permissions by running `ls -l ge
 composer require --dev phpstan/phpstan
 ```
 
+2. Run PHPStan
+```bash
+vendor/bin/phpstan analyse [options] [<paths>...]
+```
+
+For more info, see [PHPStan Documentation](https://phpstan.org/user-guide/getting-started)
+
 ## Useful Extensions
 
 ### PHPStan Deprecation Rules
