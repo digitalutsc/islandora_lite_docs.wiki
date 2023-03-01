@@ -1,0 +1,121 @@
+# Phan
+
+For detailed installation and usage instructions, visit [Getting Started](https://github.com/phan/phan/wiki/Getting-Started) and [Phan Tutorial](https://github.com/phan/phan/wiki/Tutorial-for-Analyzing-a-Large-Sloppy-Code-Base).
+1. Install [Phan](https://github.com/phan/phan).
+```bash
+isle-dc/codebase$ composer require phan/phan
+```
+
+2. Install Phan dependency: [php-ast](https://github.com/nikic/php-ast). Installation instructions can be found [here](https://github.com/nikic/php-ast#installation).
+
+2. Create `isle-dc/codebase/.phan/config.php`
+
+#### Sample Configuration File
+```php
+<?php
+
+return [
+    // Supported values: `'5.6'`, `'7.0'`, `'7.1'`, `'7.2'`, `'7.3'`,
+    // `'7.4'`, `'8.0'`, `'8.1'`, `null`.
+    'target_php_version' => 8.1,
+
+    // directories to parse and analyze
+    'directory_list' => [
+        'web/modules/contrib',
+        'web/core/lib/Drupal',
+        'vendor'
+    ],
+
+    'exclude_file_regex' => '@^vendor/.*/(tests?|Tests?)/@',
+    'exclude_analysis_directory_list' => [
+        'web/core/lib/Drupal',
+        'vendor/'
+    ],
+
+    'analyzed_file_extensions' => [
+        'php',
+    ]
+];
+```
+
+For more configuration options, please see: 
+* [Creating a Config File](https://github.com/phan/phan/wiki/Getting-Started#creating-a-config-file)
+* [Phan Config Settings](https://github.com/phan/phan/wiki/Phan-Config-Settings)
+* [/Phan/config](https://github.com/phan/phan/blob/v5/src/Phan/Config.php)
+
+3. Run Phan.
+```bash
+isle-dc/codebase$ ./vendor/bin/phan
+```
+
+# PHPStan
+
+1. Install [PHPStan](https://github.com/phpstan/phpstan)
+```bash
+composer require --dev phpstan/phpstan
+```
+
+## Useful Extensions
+
+### PHPStan Deprecation Rules
+
+[PHPStan Deprecation Rules](https://github.com/phpstan/phpstan-deprecation-rules) helps detect deprecation errors.
+
+To install:
+
+```bash
+composer require --dev phpstan/phpstan-deprecation-rules
+composer require --dev phpstan/extension-installer
+```
+
+## Generating output files for each module in a directory
+
+This shell script runs PHPStan against each subdirectory within the specified `dir`.
+
+```bash
+#!/bin/bash
+
+dir="web/modules/contrib" # directory containing modules
+
+target="phpstan_logs" # output directory
+mkdir -p $target
+
+for module in $dir/*; do
+    out=$target/$(basename "$module").txt
+    ./vendor/bin/phpstan analyse -l 9 $module > $out
+done
+```
+
+Run using the command: `./phps.sh`
+
+If permission denied, check if you have execute permissions by running `ls -l phps.sh`. If not, run `chmod +x phps.sh`.
+
+# Drupal-Check
+
+1. Install drupal-check
+```bash
+composer require mglaman/drupal-check --dev
+```
+
+## Running drupal-check against multiple directories
+
+This shell script runs drupal-check against each subdirectory within the specified `dir`, generating individual output files for each.
+
+```bash
+#!/bin/bash
+
+dir="web/modules/contrib" # directory containing modules to run drupal-check against
+target="drupal_check_logs" # output directory
+
+mkdir -p $target
+
+for module in $dir/*; do
+    out=$target/$(basename "$module").txt
+    ./vendor/bin/drupal-check -d $module > $out
+done
+```
+
+To run: `isle-dc/codebase$ ./drupalcheck.sh`
+
+If permission denied, check if you have execute permissions by running `ls -l drupalcheck.sh`. If not, run `chmod +x drupalcheck.sh`.
+
