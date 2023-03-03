@@ -94,6 +94,10 @@ vendor/bin/phpstan analyse [options] [<paths>...]
 
 For more info, see [PHPStan Documentation](https://phpstan.org/user-guide/getting-started)
 
+## Drupal Deprecation Analysis
+
+See https://github.com/mglaman/drupal-check#rollback-update-to-phpstan-level-2-for-deprecation-analysis
+
 ## Useful Extensions
 
 ### PHPStan Deprecation Rules
@@ -121,7 +125,7 @@ mkdir -p $target
 
 for module in $dir/*; do
     out=$target/$(basename "$module").txt
-    ./vendor/bin/phpstan analyse -l 9 $module > $out
+    ./vendor/bin/phpstan analyse $module > $out
 done
 ```
 
