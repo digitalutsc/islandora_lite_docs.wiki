@@ -96,7 +96,7 @@ For more info, see [PHPStan Documentation](https://phpstan.org/user-guide/gettin
 
 ## Drupal Deprecation Analysis
 
-See https://github.com/mglaman/drupal-check#rollback-update-to-phpstan-level-2-for-deprecation-analysis
+See [mglaman/drupal-check: Rollback update to PHPStan level 2 for deprecation analysis](https://github.com/mglaman/drupal-check#rollback-update-to-phpstan-level-2-for-deprecation-analysis)
 
 ## Useful Extensions
 
