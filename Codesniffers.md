@@ -125,7 +125,11 @@ mkdir -p $target
 
 for module in $dir/*; do
     out=$target/$(basename "$module").txt
-    ./vendor/bin/phpstan analyse $module > $out
+
+    if ./vendor/bin/phpstan analyse $module > $out; then
+        # delete file if no errors
+        rm $out
+    fi
 done
 ```
 
