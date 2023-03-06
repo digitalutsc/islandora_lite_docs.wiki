@@ -89,10 +89,10 @@ composer require --dev phpstan/phpstan
 
 2. Run PHPStan
 ```bash
-vendor/bin/phpstan analyse [options] [<paths>...]
+vendor/bin/phpstan analyse path1 path2 path3 ...
 ```
 
-For more info, see [PHPStan Documentation](https://phpstan.org/user-guide/getting-started)
+For more options, see [PHPStan Documentation](https://phpstan.org/user-guide/getting-started)
 
 ## Drupal Deprecation Analysis
 
@@ -144,7 +144,12 @@ If permission denied, check if you have execute permissions by running `ls -l ge
 composer require mglaman/drupal-check --dev
 ```
 
-See [drupal-check](https://github.com/mglaman/drupal-check) for more info.
+2. Run
+```bash
+path/to/vendor/bin/drupal-check -d dir/to/analyze
+```
+
+See [drupal-check](https://github.com/mglaman/drupal-check) for more configuration options.
 
 ## Running drupal-check against multiple directories
 
