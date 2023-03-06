@@ -3,6 +3,8 @@ The Drupal [OAI-PMH module](https://www.drupal.org/project/rest_oai_pmh) exposes
 ## Installation
 rest_oai_pmh is a Drupal module and can be installed via composer. 
 
+The current release (2.0.0-beta8) as of March 6th does need this patch https://www.drupal.org/files/issues/2022-06-01/mods_view_render.patch. The patch has been merged into the dev version, thus future release will not require this patch.
+
 ## Configuration
 Please see [here](https://www.drupal.org/project/rest_oai_pmh) to learn about how to configure OAI-PMH to expose Dublin Core format.  The following instructions about configuration to express entities metadata in MODS format.
 
