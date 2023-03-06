@@ -273,4 +273,80 @@ For `relatedItem` with `type="collection"`:
 | note | | note |
 
 ## Custom Plugin Development for rest_oai_pmh
+Below are a series of instructions to aid in developing a custom metadata plugin for the [REST OAI-PMH](https://www.drupal.org/project/rest_oai_pmh) module. In addition to the PHP plugin class, a html.twig template with the format of display for one entity should be prepared. This will be referenced in the plugin class and should be placed in the `templates` folder of the module.
 
+### Plugin Class
+
+Create a new .php file in the folder `src/Plugin/OaiMetadataMap`. The class should extend `OaiMetadataMapBase` and include the required namespaces.
+
+```php
+<?php
+
+namespace Drupal\rest_oai_pmh\Plugin\OaiMetadataMap;
+
+use Drupal\Core\Entity\ContentEntityInterface;
+use Drupal\rest_oai_pmh\Plugin\OaiMetadataMapBase;
+use Drupal\views\Views;
+
+/**
+ * @OaiMetadataMap(
+ *  id = "mods",
+ *  label = @Translation("MODS (View Mapping)"),
+ *  metadata_format = "mods",
+ *  template = {
+ *    "type" = "module",
+ *    "name" = "rest_oai_pmh",
+ *    "directory" = "templates",
+ *    "file" = "mods"
+ *  }
+ * )
+ */
+class Mods extends OaiMetadataMapBase {
+```
+
+The class comment contains important information on the metadata format and the template. The value of "file" under template should match the name of the template: in the case above, the template file should be named `mods.html.twig`.
+
+The plugin class should implement three methods: `getMetadataFormat`, `getMetadataWrapper`, and `transformRecord`.
+
+### `getMetadataFormat`
+
+This method provides information on the metadata format, and is used when the request made uses the verb `ListMetadataFormats`.
+
+```php
+public function getMetadataFormat() {
+    return [
+        'metadataPrefix' => 'mods',
+        'schema' => 'http://www.loc.gov/standards/mods/v3/mods-3-7.xsd',
+        'metadataNamespace' => 'http://www.loc.gov/mods/v3',
+    ];
+}
+```
+
+#### `getMetadataWrapper`
+
+This method provies the information found in the metadata wrapper found within each \<record\> when listing records.
+
+```php
+public function getMetadataWrapper() {
+    return [
+        'mods' => [
+        '@xmlns:mods' => 'http://www.loc.gov/mods/v3',
+        '@xmlns:xsi' => 'http://www.w3.org/2001/XMLSchema-instance',
+        '@xsi:schemaLocation' => 'http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-7.xsd',
+        ],
+    ];
+}
+```
+
+### `transformRecord`
+
+This method is called to render each entity that is exposed to OAI-PMH. Mapping information can be obtained in many different methods, such as an RDF mapping or a view. The variables within the final render array are the variables available for use in the twig template.
+
+```php
+public function transformRecord(ContentEntityInterface $entity) {
+    // Code to get field and mapping information and put into $render_array
+    // ...
+
+    return parent::build($render_array);
+}
+```
